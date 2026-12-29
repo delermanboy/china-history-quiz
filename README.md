@@ -1,4 +1,4 @@
-[![中国近现代史纲要 · 顺序练习 · 题型筛选 · 模拟考试](showcase/cover.svg)](https://delermanboy.github.io/china-history-quiz/)
+[![中国近现代史纲要 · 顺序练习 · 题型筛选 · 模拟考试](showcase/cover.jpg)](https://delermanboy.github.io/china-history-quiz/)
 
 # 中国近现代史纲要
 
@@ -6,9 +6,13 @@
 
 **[↗ 在线体验](https://delermanboy.github.io/china-history-quiz/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
 
-## 从这里开始
+## 一套题的组成
 
-选择单选、多选或判断题，再选一轮要练的题量。第一轮可以从 10 题开始，结束后用「错题重练」复习。
+| 单选 | 多选 | 判断 | 合计 |
+| ---: | ---: | ---: | ---: |
+| 230 | 46 | 7 | **283** |
+
+可以按 10、20、50 题分轮，也可以一次练完整套题。[浏览题库](questions.js)
 
 ## 界面预览
 
